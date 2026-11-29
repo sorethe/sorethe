@@ -27,13 +27,6 @@ Linux proxy client built on a real sing-box engine. Tauri 2 and Svelte 5 on the 
 
 `Rust` · `Tauri` · `Svelte` · `sing-box` — pre-release
 
-### [Old Grinder](https://sorethe.github.io/old-grinder/)
-
-Editorial site for a Moscow coffee shop: three tonal bands, print-inspired type, and a menu that reads like a counter. Built in Astro, ships as static HTML.
-
-`Astro` · `TypeScript` · `CSS` — [live site](https://sorethe.github.io/old-grinder/)
-
-Also: [ТОК](https://github.com/sorethe/tok-service-site) — a repair-service site demo with zero runtime npm dependencies, a native `<dialog>`, and an accessible estimate calculator.
 
 ## stack
 
